@@ -36,16 +36,24 @@ Welcome to [My Homepage](https://github.com/look-007)View more projects.
 如果发现了错误，欢迎指正。
 # 更多
 ### 鸣潮（中国服）
-[鸣潮](https://mc.kurogames.com/m/main)
+【[鸣潮](https://mc.kurogames.com/m/main)】
 
-[云·鸣潮](https://mc.kurogames.com/cloud/#/)
+【[云·鸣潮](https://mc.kurogames.com/cloud/#/)】
 ### 王者荣耀（中国服）
-[王者荣耀](https://pvp.qq.com/m/)
+【[王者荣耀](https://pvp.qq.com/m/)】
 ### 我的世界（中国网易代理_移动端）
-[我的世界](https://mc.163.com/)
+【[我的世界](https://mc.163.com/)】
+###  STEAM
+【[Steam](https://store.steampowered.com/)】
 
 # 宣发(Announcement)
 声明：以下信息由第三方提供，我方不做任何保证，请浏览时保持谨慎，谨防电信网络诈骗。
 
 Disclaimer: The following information is provided by a third party, and we make no guarantees. Please exercise caution when browsing and be vigilant against telecom and online fraud.
 ### ！这个人很懒，什么也没有留下。
+# 如果你是Dai Xinyv，泥阔以试着访问【[DXY的专属仓库](https://github.com/look-007/Love-DXY)】
+## 如何确定你是那个人？
+-----You yes or no? 🌏In Henyang,Hunan,CN & 🎂08.05.25
+
+## DXY，Dai Xinyv是谁？
+-----是在我的人生轨迹中留下回忆的人。
