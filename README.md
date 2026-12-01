@@ -51,9 +51,3 @@ Welcome to [My Homepage](https://github.com/look-007)View more projects.
 
 Disclaimer: The following information is provided by a third party, and we make no guarantees. Please exercise caution when browsing and be vigilant against telecom and online fraud.
 ### ！这个人很懒，什么也没有留下。
-# 如果你是Dai Xinyv，泥阔以试着访问【[DXY的专属仓库](https://github.com/look-007/Love-DXY)】
-## 如何确定你是那个人？
------You yes or no? 🌏In Henyang,Hunan,CN & 🎂08.05.25
-
-## DXY，Dai Xinyv是谁？
------是在我的人生轨迹中留下回忆的人。
